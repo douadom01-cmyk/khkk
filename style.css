@@ -1,0 +1,213 @@
+*{
+    font-family: "Poppins";
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 60px;
+    padding: 20px 65px;    
+}
+header #Start_List{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+header #Start_List li a{
+    text-decoration: none;
+    font-weight: 500;
+    color: #000;
+}
+#logo h1{
+    color: #2f6aeb;
+}
+#Hero{
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    display: flex;
+    gap: 30px;
+    padding: 80px;
+    justify-content: center;
+
+}
+#Hero #left_part h1{
+    color: white;
+    font-size:55px;
+    width: 800px;
+    margin-top: 100px;
+    order: 1;
+}
+#Hero img{
+    display: flex;
+    width: 700px;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    
+}
+#Hero #left_part p{
+    order: 1;
+    color: white;
+    width: 600px;
+    margin-top: 15px; 
+}
+#Hero #left_part button{
+    order: 1;
+    margin-top: 30px;
+    padding: 15px 30px;
+    border-radius: 6px;
+    border: none;
+    color: #2575fc;
+    font-weight: 600;
+}
+#middle_part{
+    background-color:whitesmoke;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    margin-bottom: 80px;
+}
+#middle_part h1{
+    margin-top: 80px;
+}
+nav{
+    display: block;
+}
+#part_1{
+    
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    
+    flex-wrap: wrap;
+    width: 1600px;
+}
+.boxs{
+    background-color: white;
+    width: 300px;
+    padding: 30px 50px;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+
+}
+.boxs h3{
+    margin-bottom: 15px;
+}
+.boxs button{
+    margin-top: 20px;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    background-color: #2f6aeb;
+    color: white;
+}
+.boxs img{
+    width: 70px;
+    margin-bottom: 20px;
+}
+#box_5{
+    margin-left: 800px;
+    margin-bottom: 500px;
+}
+#Our{
+    text-align: center;
+    margin-bottom: 40px;
+}
+#Lowr_part{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+#Lowr_part #Meet{
+    margin-top: 100px;
+}
+#Meet{
+    text-align: center;
+    margin-bottom: 50px
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: solid 2px rgba(0, 0, 0, 0.075);
+    border-radius: 10px;
+    padding: 20px;
+    flex-wrap: wrap;
+    
+}
+#Lowr_part .box .pp{
+    color: #2f6aeb;
+    font-weight: 600;
+    margin-top: 20px;
+}
+#Lowr_part .box p{
+    margin-top: 20px;
+    width: 500px;    
+}
+#Lowr_part .box img{
+    border: #2575fc solid 4px;
+    border-radius: 100%;
+    margin-bottom: 35px;
+}
+
+@media (max-width: 768px) {
+   *{
+    margin: 0;
+    gap: 0;
+   }
+   #Hero{
+    flex-direction: column-reverse;
+    text-align: center;
+    align-items: center;
+    padding: 0;
+
+   }
+   #Lowr_part{
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+   }
+   .boxs{
+    text-align: center;
+   }
+   .box{
+    min-width: 50px;
+   }
+  header{
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    padding: 0px;
+    padding-bottom: 20px;
+   
+  }
+   #logo h1{
+    margin-bottom: 20px;
+    margin-top: 10px;
+   }
+   #Hero #left_part h1{
+    width: 90%;
+    margin: 0;
+    margin-left: 6%;
+    text-align: center;
+    font-size: 35px;
+   }
+   #Hero img{
+     min-width: 300px;
+     width: 80%;
+   }
+   #Hero #left_part button{
+    margin-bottom: 90px;
+   }
+   #Hero #left_part p{
+        width: 80%;
+        margin-left: 40px;
+        
+   }
+  
+}
